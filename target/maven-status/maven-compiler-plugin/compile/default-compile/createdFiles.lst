@@ -1,0 +1,8 @@
+com\acme\scheduler\domain\SlotStatus.class
+com\acme\scheduler\SchedulerApplication.class
+com\acme\scheduler\repository\TimeSlotRepository.class
+com\acme\scheduler\web\SlotController.class
+com\acme\config\OpenAPIConfig.class
+com\acme\scheduler\domain\TimeSlot.class
+com\acme\scheduler\web\dto\CreateSlotRequest.class
+com\acme\scheduler\web\dto\SlotResponse.class
